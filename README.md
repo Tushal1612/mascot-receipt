@@ -1,4 +1,4 @@
-# mascot-receipt
+
 # 🦍 Mascot Events Receipt Generator
 
 A mobile-friendly web app for a mascot events business in Ahmedabad.
